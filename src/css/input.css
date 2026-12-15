@@ -1,2 +1,97 @@
 @import "tailwindcss";
 @import "./variables.css";
+
+@layer components {
+  .nav-link {
+    @apply relative inline-block text-dark-grayish-blue;
+    @apply transition-colors duration-300;
+    @apply hover:text-orange;
+    @apply after:absolute after:bottom-[-5px] after:left-1/2;
+    @apply after:h-[2px] after:w-0 after:bg-orange;
+    @apply after:-translate-x-1/2;
+    @apply after:transition-all after:duration-300;
+    @apply hover:after:w-full;
+
+    @apply max-md:block max-md:w-full max-md:rounded-md;
+    @apply max-md:px-3 max-md:py-2;
+    @apply max-md:hover:bg-grayish-blue/15;
+    @apply max-md:active:bg-transparent;
+  }
+
+  .btn-primary {
+    @apply w-max bg-red text-dark-blue px-8 py-3;
+    @apply text-[15px] font-extrabold uppercase tracking-[0.2em];
+    @apply transition-colors duration-300;
+    @apply hover:bg-dark-blue hover:text-off-white;
+    @apply active:bg-transparent active:text-orange;
+  }
+
+  .text-description {
+    @apply text-[15px] text-dark-grayish-blue leading-[1.7];
+  }
+
+  /* New */
+  .new-section {
+    @apply flex flex-col gap-8 bg-dark-blue p-5;
+  }
+
+  .new-title {
+    @apply text-3xl font-bold text-orange;
+  }
+
+  .new-heading {
+    @apply text-[18px] font-extrabold text-off-white;
+    @apply hover:text-orange transition-colors duration-300;
+    @apply active:text-off-white;
+  }
+
+  .new-description {
+    @apply text-[15px] text-grayish-blue leading-[1.7];
+  }
+
+  .new-item {
+    @apply flex flex-col gap-1 max-w-full;
+  }
+
+  /* News */
+  .news-number {
+    @apply min-w-0 w-full text-3xl font-extrabold text-red;
+  }
+
+  .news-heading {
+    @apply min-w-0 w-full text-[18px] font-extrabold text-dark-blue;
+    overflow-wrap: anywhere;
+    @apply hover:text-red transition-colors duration-300;
+    @apply active:text-dark-grayish-blue;
+  }
+
+  .news-description {
+    @apply min-w-0 w-full text-[15px] text-dark-grayish-blue leading-[1.7];
+    overflow-wrap: anywhere;
+  }
+
+  .news-image {
+    @apply w-[100px] h-auto shrink-0 object-contain mb-auto md:mb-0;
+  }
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../../assets/fonts/static/Inter-Regular.ttf") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../../assets/fonts/static/Inter-Bold.ttf") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../../assets/fonts/static/Inter-ExtraBold.ttf") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+}
