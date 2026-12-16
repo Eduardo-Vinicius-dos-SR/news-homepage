@@ -1,135 +1,122 @@
 # News Homepage
 
-A responsive news homepage built as a [Frontend Mentor](https://www.frontendmentor.io/) challenge. The project focuses on recreating the supplied desktop and mobile layouts with semantic HTML, Tailwind CSS, and a small amount of JavaScript.
+A responsive news homepage built as a [Frontend Mentor](https://www.frontendmentor.io/) challenge. The project uses semantic HTML, Tailwind CSS v4 and JavaScript.
 
 ## Preview
-
 ![News Homepage preview](./assets/images/screenshot.png)
 
 ## Links
 
-- **Live site:** Add your deployed URL
-- **Repository:** Add your GitHub repository URL
-- **Frontend Mentor challenge:** https://www.frontendmentor.io/challenges/news-homepage-H6SWTa1MFl
+- **Live site:** [Add your deployed project URL](https://news-homepage0f.netlify.app)
+- **Frontend Mentor:** [News homepage challenge](https://www.frontendmentor.io/challenges/news-homepage-H6SWTa1MFl)
+
+## Features
+
+- Responsive layout for mobile and desktop screens.
+- Desktop layout built with CSS Grid.
+- Mobile navigation menu.
+- Interactive hover states for navigation links and other interactive elements.
+- Hash-based navigation between the homepage and news sections.
+- News content rendered dynamically with JavaScript.
+- Custom Inter typography.
+- Semantic HTML and descriptive image alternative text.
 
 ## Built with
 
 - HTML5
 - Tailwind CSS v4
 - JavaScript
-- Tailwind CLI
-- Mobile-first responsive workflow
-- Git and GitHub
+- CSS Grid
+- Mobile-first responsive design
 
 ## Getting started
 
 ### Prerequisites
 
-Install [Node.js](https://nodejs.org/) (which includes npm) and Git.
+Make sure you have [Node.js](https://nodejs.org/) and npm installed.
 
-Check that they are available:
+### Installation
 
-```bash
-node --version
-npm --version
-git --version
-```
+1. Clone this repository:
 
-### 1. Clone the repository
+   ```bash
+   git clone https://github.com/Eduardo-Vinicius-dos-SR/news-homepage
+   ```
 
-```bash
-git clone https://github.com/Eduardo-Vinicius-dos-SR/news-homepage
-cd news-homepage
-```
+2. Open the project folder:
 
-Or download the repository as a ZIP file and open its folder in your terminal.
+   ```bash
+   cd news-homepage
+   ```
 
-### 2. Install dependencies
+3. Install the dependencies:
 
-```bash
-npm install
-```
+   ```bash
+   npm install
+   ```
 
-### 3. Start the Tailwind watcher
+### Run the project
+
+Start the Tailwind CSS development process:
 
 ```bash
 npm run dev
 ```
 
-Keep this terminal process running while you work. Tailwind will rebuild the output stylesheet when it detects changes in your source files.
+Keep this command running while you work. Then open `index.html` with the VS Code Live Server extension.
 
-### 4. Open the page
+### Build for production
 
-Open `index.html` in your browser using a local development server, such as the **Live Server** extension in Visual Studio Code.
-
-The HTML file should load the generated stylesheet from `dist/output.css`.
-
-### 5. Create a production build
+Generate the minified CSS file:
 
 ```bash
 npm run build
 ```
 
-This generates a minified stylesheet in `dist/output.css`.
+## Tailwind CSS configuration
 
-## Tailwind CSS setup
-
-This project uses the Tailwind CSS v4 CLI workflow.
-
-Install the packages:
-
-```bash
-npm install tailwindcss @tailwindcss/cli
-```
-
-In `src/input.css`, import Tailwind:
-
-```css
-@import "tailwindcss";
-```
-
-Build the stylesheet in watch mode:
-
-```bash
-npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch
-```
-
-The project scripts in `package.json` can be configured like this:
+The project uses Tailwind CSS v4 with the CLI. The scripts are configured in `package.json`:
 
 ```json
 {
   "scripts": {
-    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch",
-    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --minify"
+    "dev": "npx @tailwindcss/cli -i ./src/css/input.css -o ./dist/output.css --watch",
+    "build": "npx @tailwindcss/cli -i ./src/css/input.css -o ./dist/output.css --minify"
   }
 }
 ```
 
-In `index.html`, reference the generated file:
+The main stylesheet imports Tailwind and the project's custom variables:
 
-```html
-<link rel="stylesheet" href="./dist/output.css">
+```css
+@import "tailwindcss";
+@import "./variables.css";
 ```
 
-## Suggested project structure
+## Project structure
 
 ```text
 news-homepage/
 ├── assets/
+│   ├── fonts/
 │   └── images/
-├── src/
-│   ├── input.css
-│   └── script.js
 ├── dist/
 │   └── output.css
+├── src/
+│   ├── css/
+│   │   ├── input.css
+│   │   └── variables.css
+│   └── js/
+│       ├── index.js
+│       └── router.js
 ├── index.html
-├── .gitignore
-├── package-lock.json
 ├── package.json
 └── README.md
 ```
 
-You can adjust this structure to match the starter files supplied by Frontend Mentor. Keep the original challenge assets organized and avoid renaming files until you have checked where they are used.
+## Design reference
+
+This project is based on the [Frontend Mentor News Homepage challenge](https://www.frontendmentor.io/challenges/news-homepage-H6SWTa1MFl).
 
 ## Design reference
 
