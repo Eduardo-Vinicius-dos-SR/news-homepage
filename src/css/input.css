@@ -96,10 +96,6 @@
   font-style: normal;
 }
 
-.nav-link[aria-current="page"] {
-  color: var(--color-orange);
-}
-
 @media (min-width: 1921px) {
   body { zoom: 1.4; }
 }

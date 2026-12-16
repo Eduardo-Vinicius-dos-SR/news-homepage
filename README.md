@@ -4,8 +4,6 @@ A responsive news homepage built as a [Frontend Mentor](https://www.frontendment
 
 ## Preview
 
-> Add a screenshot of your finished project to `assets/images/` and update the path below.
-
 ![News Homepage preview](./assets/images/screenshot.png)
 
 ## Links
@@ -40,7 +38,7 @@ git --version
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/news-homepage.git
+git clone https://github.com/Eduardo-Vinicius-dos-SR/news-homepage
 cd news-homepage
 ```
 
@@ -154,13 +152,13 @@ Test the layout across the full range of screen sizes, not only the two referenc
 
 ## Challenge requirements
 
-- [ ] Match the supplied mobile and desktop designs.
-- [ ] Make the layout responsive.
-- [ ] Add visible hover states to interactive elements.
+- [x] Match the supplied mobile and desktop designs.
+- [x] Make the layout responsive.
+- [x] Add visible hover states to interactive elements.
 - [ ] Add visible keyboard focus states.
-- [ ] Use semantic HTML elements.
-- [ ] Check that images have useful alternative text.
-- [ ] Test the navigation and any JavaScript interactions.
+- [x] Use semantic HTML elements.
+- [x] Check that images have useful alternative text.
+- [x] Test the navigation and any JavaScript interactions.
 - [ ] Check the browser console for errors.
 
 ## Development notes
