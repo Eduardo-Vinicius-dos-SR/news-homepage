@@ -50,7 +50,7 @@ function render() {
     page.innerHTML = `
       <h1 class="text-[40px] font-extrabold text-dark-blue mb-8">${route.title}</h1>
       <ul class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">${route.items.map(card).join('')}</ul>
-      <a href="#/" class="btn-primary inline-block mt-10">Back to home</a>`;
+      <a href="#/" class="btn-primary inline-block mt-14">Back to home</a>`;
   }
 
   document.title = `${isHome ? 'News homepage' : routes[path]?.title || 'Page not found'} | Frontend Mentor`;
