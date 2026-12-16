@@ -26,7 +26,7 @@
     @apply active:bg-transparent active:text-orange;
   }
 
-  .text-description {
+  .text-description  {
     @apply text-[15px] text-dark-grayish-blue leading-[1.7];
   }
 
@@ -77,21 +77,37 @@
 
 @font-face {
   font-family: "Inter";
-  src: url("../../assets/fonts/static/Inter-Regular.ttf") format("woff2");
+  src: url("../../assets/fonts/static/Inter-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
   font-family: "Inter";
-  src: url("../../assets/fonts/static/Inter-Bold.ttf") format("woff2");
+  src: url("../../assets/fonts/static/Inter-Bold.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
 }
 
 @font-face {
   font-family: "Inter";
-  src: url("../../assets/fonts/static/Inter-ExtraBold.ttf") format("woff2");
+  src: url("../../assets/fonts/static/Inter-ExtraBold.ttf") format("truetype");
   font-weight: 800;
   font-style: normal;
+}
+
+.nav-link[aria-current="page"] {
+  color: var(--color-orange);
+}
+
+@media (min-width: 1921px) {
+  body { zoom: 1.4; }
+}
+
+@media (min-width: 2560px) {
+  body { zoom: 1.8; }
+}
+
+@media (min-width: 3840px) {
+  body { zoom: 2.7; }
 }
