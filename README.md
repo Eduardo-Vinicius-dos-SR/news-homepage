@@ -156,7 +156,7 @@ The supplied Frontend Mentor style guide specifies:
 - [x] Use semantic HTML elements.
 - [x] Check that images have useful alternative text.
 - [x] Test the navigation and any JavaScript interactions.
-- [ ] Check the browser console for errors.
+- [x] Check the browser console for errors.
 
 ## Development notes
 
