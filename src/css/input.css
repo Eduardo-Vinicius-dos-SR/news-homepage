@@ -77,21 +77,21 @@
 
 @font-face {
   font-family: "Inter";
-  src: url("../../assets/fonts/static/Inter-Regular.ttf") format("truetype");
+  src: url("../assets/fonts/static/Inter-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
   font-family: "Inter";
-  src: url("../../assets/fonts/static/Inter-Bold.ttf") format("truetype");
+  src: url("../assets/fonts/static/Inter-Bold.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
 }
 
 @font-face {
   font-family: "Inter";
-  src: url("../../assets/fonts/static/Inter-ExtraBold.ttf") format("truetype");
+  src: url("../assets/fonts/static/Inter-ExtraBold.ttf") format("truetype");
   font-weight: 800;
   font-style: normal;
 }
@@ -106,4 +106,23 @@
 
 @media (min-width: 3840px) {
   body { zoom: 2.7; }
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--color-red);
+  outline-offset: 4px;
+}
+
+.nav-link:focus-visible {
+  color: var(--color-orange);
+}
+
+.nav-link:focus-visible::after {
+  width: 100%;
+}
+
+.new-section a:focus-visible {
+  color: var(--color-orange);
+  outline-color: var(--color-orange);
 }

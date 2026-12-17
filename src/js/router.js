@@ -30,9 +30,27 @@ const routes = {
 const home = document.querySelector('#main-content');
 const page = document.querySelector('#page');
 
+const alts = {
+  'image-web-3-desktop.jpg': 'Colorful geometric blocks and cylinders',
+  'image-retro-pcs.jpg': 'Retro computers under blue and pink lights',
+  'image-top-laptops.jpg': 'Laptop keyboard with red backlight',
+  'image-gaming-growth.jpg': 'Hand below a floating game controller',
+  'news-hydrogen.svg': 'Illustration of a red car with bubbles',
+  'news-ev.svg': 'Illustration of a car and a lightning bolt',
+  'news-ai.svg': 'Illustration of a picture breaking into squares',
+  'news-midjourney.svg': 'Illustration of a sailboat and an orange sun',
+  'news-ranking.svg': 'Illustration of a podium with a star',
+  'news-vc.svg': 'Illustration of a rising bar chart',
+  'news-funding.svg': 'Illustration of a falling bar chart',
+  'news-seed.svg': 'Illustration of a sprout in a pot',
+  'news-retro.svg': 'Illustration of a vintage computer',
+  'news-pcgaming.svg': 'Illustration of a gaming computer',
+  'news-games.svg': 'Illustration of a game controller',
+};
+
 const card = ([title, text, image, url, source]) => `
   <li class="flex flex-col gap-3 border-t border-grayish-blue pt-5">
-    ${image ? `<img src="${img}${image}" alt="" class="w-full h-52 object-cover">` : ''}
+    ${image ? `<img src="${img}${image}" alt="${alts[image] || ''}" class="w-full h-52 object-cover">` : ''}
     <h2 class="text-[18px] font-extrabold text-dark-blue">${title}</h2>
     <p class="text-description">${text}</p>
     ${url ? `<a href="${url}" target="_blank" rel="noopener noreferrer" class="text-[15px] font-bold text-dark-blue underline hover:text-red">Source: ${source}</a>` : ''}
@@ -61,7 +79,10 @@ function render() {
   });
 
   document.querySelector('#navigation').classList.add('hidden');
-  document.querySelector('#menu-toggle').setAttribute('aria-expanded', 'false');
+  const toggle = document.querySelector('#menu-toggle');
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.children[0].setAttribute('src', `${img}icon-menu.svg`);
+  toggle.children[0].setAttribute('alt', 'Abrir menu');
   window.scrollTo(0, 0);
 }
 
