@@ -7,19 +7,33 @@ A responsive news homepage built as a [Frontend Mentor](https://www.frontendment
 
 ## Links
 
-- **Live site:** [Add your deployed project URL](https://news-homepage0f.netlify.app)
+- **Live site:** [news-homepage0f.netlify.app](https://news-homepage0f.netlify.app)
 - **Frontend Mentor:** [News homepage challenge](https://www.frontendmentor.io/challenges/news-homepage-H6SWTa1MFl)
 
 ## Features
 
-- Responsive layout for mobile and desktop screens.
+- Responsive layout for mobile, desktop and screens wider than 1920px.
 - Desktop layout built with CSS Grid.
 - Mobile navigation menu.
 - Interactive hover states for navigation links and other interactive elements.
 - Hash-based navigation between the homepage and news sections.
 - News content rendered dynamically with JavaScript.
 - Custom Inter typography.
+- Visible keyboard focus states.
 - Semantic HTML and descriptive image alternative text.
+- Original SVG illustrations for the news pages.
+
+## Routes
+
+| Route | Content |
+|---|---|
+| `#/` | Homepage |
+| `#/new` | Latest stories |
+| `#/popular` | Popular stories |
+| `#/trending` | Trending stories |
+| `#/categories` | Stories by category |
+
+News added to these pages is a static snapshot from December 2026, with a link to each source. To edit it, update `src/js/router.js`.
 
 ## Built with
 
@@ -116,9 +130,7 @@ news-homepage/
 
 ## Design reference
 
-This project is based on the [Frontend Mentor News Homepage challenge](https://www.frontendmentor.io/challenges/news-homepage-H6SWTa1MFl).
-
-## Design reference
+Based on the [Frontend Mentor News Homepage challenge](https://www.frontendmentor.io/challenges/news-homepage-H6SWTa1MFl).
 
 The supplied Frontend Mentor style guide specifies:
 
@@ -135,14 +147,12 @@ The supplied Frontend Mentor style guide specifies:
 | Paragraph size reference | 15px |
 | Design reference widths | 375px mobile / 1440px desktop |
 
-Test the layout across the full range of screen sizes, not only the two reference widths.
-
 ## Challenge requirements
 
 - [x] Match the supplied mobile and desktop designs.
 - [x] Make the layout responsive.
 - [x] Add visible hover states to interactive elements.
-- [ ] Add visible keyboard focus states.
+- [x] Add visible keyboard focus states.
 - [x] Use semantic HTML elements.
 - [x] Check that images have useful alternative text.
 - [x] Test the navigation and any JavaScript interactions.
@@ -150,7 +160,9 @@ Test the layout across the full range of screen sizes, not only the two referenc
 
 ## Development notes
 
-Use this section to record implementation decisions, challenges, and things learned while building the project. Replace this note with your own reflections when the project is complete.
+- **Hash routing:** pages change without a server setup or a framework.
+- **One data source:** each story is declared once in `router.js` and reused across routes.
+- **Large screens:** CSS `zoom` scales the whole layout above 1920px, keeping its proportions.
 
 ## Acknowledgments
 
